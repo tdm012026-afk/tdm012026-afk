@@ -26,14 +26,14 @@ My Goal is to find a problem, examine, improve and make thing to Work.
 
 ### Technologies Im working with...
 
-Languages:       C#
-Frameworks:      .NET / ASP.NET Core
-Database:        PostgreSQL
-ORM:             Entity Framework Core
-Testing:         xUnit
-Containers:      Docker
-Version Control: Git / GitHub
-IDE:             Visual Studio
+* Languages:       C#
+* Frameworks:      .NET / ASP.NET Core
+* Database:        PostgreSQL
+* ORM:             Entity Framework Core
+* Testing:         xUnit
+* Containers:      Docker
+* Version Control: Git / GitHub
+* IDE:             Visual Studio
 
 
 
