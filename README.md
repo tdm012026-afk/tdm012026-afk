@@ -36,6 +36,8 @@ My Goal is to find a problem, examine, improve and make things to Work.
 * Version Control: Git / GitHub
 * IDE:             Visual Studio
 
-
+##
+Ckeck My LinkedIn profile : 
+https://www.linkedin.com/in/tomasz-debowski-4a3215306/
 
 
