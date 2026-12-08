@@ -12,10 +12,8 @@ My Goal is to find a problem, examine, improve and make thing to Work.
 <img align="left" alt=".Net" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" style="padding-right:10px;" />
 
 
+### Current Focus
 
-
-### 
-Current Focus
 * C# and modern .NET
 * ASP.NET Core Web APIs
 * REST API design
