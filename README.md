@@ -14,7 +14,8 @@ My Goal is to find a problem, examine, improve and make thing to Work.
 
 
 
-### Current Focus
+### 
+Current Focus
 * C# and modern .NET
 * ASP.NET Core Web APIs
 * REST API design
