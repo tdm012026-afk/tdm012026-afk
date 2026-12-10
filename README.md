@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+##
+Ckeck My LinkedIn profile : 
+https://www.linkedin.com/in/tomasz-debowski-4a3215306/
+
 ### About Me
 
 Hi. I'm a junior Backend developer, focused in improving my skills in C# and .NET. With a strong interest in backend development and Cybersecurity.
@@ -36,8 +40,6 @@ My Goal is to find a problem, examine, improve and make things to Work.
 * Version Control: Git / GitHub
 * IDE:             Visual Studio
 
-##
-Ckeck My LinkedIn profile : 
-https://www.linkedin.com/in/tomasz-debowski-4a3215306/
+
 
 
